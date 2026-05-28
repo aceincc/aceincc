@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>Untitled</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <nav class="navbar">
+  <div class="logo">ACE APPAREL</div>
+  <div class="nav-links">
+    <a href="#">SHOP</a>
+    <a href="#">COLLECTIONS</a>
+    <a href="#">ABOUT</a>
+  </div>
+  <div class="cart-status">CART (<span id="cart-count">0</span>)</div>
+</nav>
+
+<header class="hero-section">
+  <div class="hero-content">
+    <h1>ACE OR NOTHING</h1>
+    <p>Premium Heavyweight Essentials.</p>
+    <a href="#shop" class="btn">EXPLORE DROP</a>
+  </div>
+</header>
+
+<section id="shop" class="products-section">
+  <h2 class="section-title">LATEST RELEASES</h2>
+  
+  <div class="product-grid">
+    <!-- Product 1 -->
+    <div class="product-card">
+      <div class="product-image-placeholder">
+        <span class="card-outline">♠</span>
+      </div>
+      <div class="product-info">
+        <h3>Heavyweight Black Hoodie</h3>
+        <p class="price">$85.00</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Heavyweight Black Hoodie')">ADD TO CART</button>
+      </div>
+    </div>
+
+    <!-- Product 2 -->
+    <div class="product-card">
+      <div class="product-image-placeholder">
+        <span class="card-outline">♠</span>
+      </div>
+      <div class="product-info">
+        <h3>Minimalist Graphic Tee</h3>
+        <p class="price">$45.00</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Minimalist Graphic Tee')">ADD TO CART</button>
+      </div>
+    </div>
+
+    <!-- Product 3 -->
+    <div class="product-card">
+      <div class="product-image-placeholder">
+        <span class="card-outline">♠</span>
+      </div>
+      <div class="product-info">
+        <h3>Vintage Distressed Sweatpants</h3>
+        <p class="price">$75.00</p>
+        <button class="add-to-cart-btn" onclick="addToCart('Vintage Distressed Sweatpants')">ADD TO CART</button>
+      </div>
+    </div>
+  </div>
+</section>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>
